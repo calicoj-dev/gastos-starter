@@ -27,7 +27,7 @@ export function AvisoConectarClaude() {
       <p className="mt-2 text-stone-700">Con ella la app lee las fotos. Mientras tanto puedes escribir los gastos a mano.</p>
       <ol className="mt-2 list-decimal space-y-1 pl-5 text-stone-700">
         <li>En Vercel, abre tu proyecto → <strong>Settings</strong> → <strong>Environment Variables</strong>.</li>
-        <li>Agrega <code>ANTHROPIC_API_KEY</code> y pega la clave. Márcala como <strong>Sensitive</strong>.</li>
+        <li>Agrega <code>ANTHROPIC_API_KEY</code>, pega la clave y en <strong>Type</strong> elige <strong>Secret</strong>.</li>
         <li>Ve a <strong>Deployments</strong>, abre el menú del primero y pulsa <strong>Redeploy</strong>.</li>
       </ol>
       <p className="mt-2 text-stone-700">La clave es secreta: no la pegues en GitHub, en un chat ni en el código.</p>

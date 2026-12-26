@@ -31,7 +31,7 @@ export default async function Resumen({ searchParams }: { searchParams: Promise<
       <Barras titulo="Gastos por mes" datos={porMes.map((m) => ({ nombre: verMes(m.nombre), total: m.total }))} />
       <nav className="flex flex-wrap gap-2" aria-label="Escoge el mes">
         {meses.map((m) => (
-          <Link key={m} href={`/resumen?mes=${m}`} scroll={false} aria-current={m === mes ? "page" : undefined} className={m === mes ? "boton" : "boton-claro"}>{verMes(m)}</Link>
+          <Link key={m} href={`/resumen?mes=${m}`} scroll={false} aria-current={m === mes ? "page" : undefined} className={m === mes ? "boton" : "boton-claro"}><span className="inline-block first-letter:uppercase">{verMes(m)}</span></Link>
         ))}
       </nav>
       <Barras titulo={`En qué se gastó en ${verMes(mes)}`} datos={sumarPor(delMes, (g) => g.categoria)} />
