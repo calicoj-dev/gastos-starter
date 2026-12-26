@@ -36,7 +36,7 @@ export async function crearCuenta(formulario: FormData) {
   if (!data.session) {
     redirect(`/entrar?error=${encodeURIComponent("Tu cuenta quedó creada, pero Supabase pide confirmar el correo. En Supabase, desactiva «Confirm email» y crea otra cuenta.")}`);
   }
-  redirect("/");
+  redirect("/perfil");
 }
 
 export async function cerrarSesion() {
